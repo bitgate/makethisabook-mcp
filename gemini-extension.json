@@ -1,0 +1,11 @@
+{
+  "name": "makethisabook-mcp",
+  "version": "1.0.0",
+  "description": "Amazon KDP book formatting, spine width and full-wrap cover calculators, interior margins, royalty math, preflight checks, and Typst KDP book templates by MakeThisABook (https://makethisabook.com).",
+  "contextFileName": "AGENTS.md",
+  "mcpServers": {
+    "makethisabook": {
+      "httpUrl": "https://makethisabook.com/mcp"
+    }
+  }
+}
