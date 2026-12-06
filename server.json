@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.makethisabook/kdp-tools",
-  "description": "Amazon KDP print spine, full-wrap cover, gutter, royalty, preflight, and Typst book tools by MakeThisABook.",
+  "description": "Amazon KDP spine, cover wrap, gutter, royalty, preflight, and Typst book tools by MakeThisABook.",
   "version": "1.0.0",
   "websiteUrl": "https://makethisabook.com",
   "repository": {
