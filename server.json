@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.makethisabook/kdp-tools",
+  "description": "Amazon KDP print spine, full-wrap cover, gutter, royalty, preflight, and Typst book tools by MakeThisABook.",
+  "version": "1.0.0",
+  "websiteUrl": "https://makethisabook.com",
+  "repository": {
+    "url": "https://github.com/bitgate/makethisabook-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://makethisabook.com/mcp"
+    }
+  ]
+}

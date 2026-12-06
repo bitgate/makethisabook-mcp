@@ -1,0 +1,52 @@
+{
+  "name": "makethisabook-mcp",
+  "version": "1.0.0",
+  "description": "MakeThisABook MCP server & CLI: Amazon KDP spine, cover wrap, margin, royalty, preflight tools and Typst book templates for AI agents and self-publishers",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "makethisabook-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://makethisabook.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bitgate/makethisabook-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bitgate/makethisabook-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "amazon-kdp",
+    "self-publishing",
+    "typst",
+    "ebook",
+    "book-formatting",
+    "cli",
+    "makethisabook"
+  ],
+  "scripts": {
+    "bundle": "node scripts/bundle.mjs",
+    "bundle:check": "node scripts/bundle.mjs --check",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12",
+    "zod": "^4.3.6"
+  },
+  "overrides": {
+    "vite": "^7.3.7"
+  }
+}
