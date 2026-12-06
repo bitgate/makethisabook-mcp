@@ -1,0 +1,27 @@
+{
+  "name": "makethisabook",
+  "version": "1.0.0",
+  "description": "Amazon KDP book formatting, spine width and cover wrap calculators, margins, royalty math, preflight checks, and Typst KDP templates by MakeThisABook (https://makethisabook.com).",
+  "author": {
+    "name": "Bitgate",
+    "url": "https://makethisabook.com"
+  },
+  "homepage": "https://makethisabook.com",
+  "repository": "https://github.com/bitgate/makethisabook-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "amazon-kdp",
+    "book-publishing",
+    "self-publishing",
+    "typst",
+    "epub",
+    "makethisabook"
+  ],
+  "mcpServers": {
+    "makethisabook": {
+      "type": "http",
+      "url": "https://makethisabook.com/mcp"
+    }
+  }
+}
