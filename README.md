@@ -249,6 +249,11 @@ npm run bundle:check
 npm test
 ```
 
+## Directories
+
+[![MakeThisABook MCP connector](https://glama.ai/mcp/connectors/com.makethisabook/kdp-tools/badges/score.svg)](https://glama.ai/mcp/connectors/com.makethisabook/kdp-tools)
+[![Listed on AllMCPs](https://allmcps.com/api/badge/makethisabook-mcp-server?style=shield)](https://allmcps.com/mcp/makethisabook-mcp-server)
+
 ## License
 
 MIT
